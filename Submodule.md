@@ -1,0 +1,2 @@
+# Cloning Repository With a Sub-module
+Upon cloning the repository, the sub-module directory will appear, but will be empty. Two additional commands need to be run to set up. Run `git submodule init` to initialize your local configuration file then `git submodule update` to fetch all the data from that project and check out the appropriate commit.
